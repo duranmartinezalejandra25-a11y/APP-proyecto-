@@ -1,0 +1,5 @@
+# Entornos virtuales de Python
+venv/
+
+# Directorios de caché de Python
+__pycache__/
